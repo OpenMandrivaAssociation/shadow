@@ -18,7 +18,7 @@
 
 Summary:	Utilities for managing shadow password files and user/group accounts
 Name:		shadow
-Version:	4.20.4
+Version:	4.20.5
 Release:	1
 License:	BSD
 Group:		System/Base
