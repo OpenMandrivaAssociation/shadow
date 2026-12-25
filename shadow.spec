@@ -1,4 +1,4 @@
-%define major 6
+%define major 7
 %define oldlibname %mklibname subid 4
 %define libname %mklibname subid
 %define devname %mklibname subid -d
@@ -18,7 +18,7 @@
 
 Summary:	Utilities for managing shadow password files and user/group accounts
 Name:		shadow
-Version:	4.20.5
+Version:	4.21.1
 Release:	1
 License:	BSD
 Group:		System/Base
